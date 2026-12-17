@@ -1,0 +1,78 @@
+/* Design tokens, shared with indrajithbandara.is-a.dev so the lab looks
+   like itself wherever it runs. Dark, warm light, and four terminal
+   schemes — lab.css only ever reads these variables. */
+:root {
+  /* Calm Obsidian — Dark Mode */
+  --bg: #000000;
+  --bg-alt: #080808;
+  --surface: #0D0D0D;
+  --surface-2: #161616;
+  --border: #252525;
+  --border-strong: #323232;
+  --text: #F5F5F5;
+  --text-body: #DADADA;
+  --text-dim: #A5A5A5;
+  --text-faint: #A5A5A5;
+  --accent: #79CDA5;
+  --accent-dim: #8DAE9B;
+  --accent-soft: #8DAE9B;
+  --accent-glow: rgba(121, 205, 165, 0.08);
+  --on-accent: #04130c;
+  --shadow-soft: 0 18px 40px -22px rgba(0, 0, 0, 0.85);
+  --danger: #ff6b6b;
+  --term-flag: #E8B86B;
+
+  /* type */
+  --font-display: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+
+  /* layout */
+  --container: 1180px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --transition: 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- light theme override ---------- */
+:root[data-theme="light"] {
+  /* Calm Editorial — Light Mode */
+  --bg: #F8F9F5;
+  --bg-alt: #E8EFE7;
+  --surface: #FFFFFF;
+  --surface-2: #E8EFE7;
+  --border: #C4D2C6;
+  --border-strong: #9DB4A2;
+  --text: #293630;
+  --text-body: #293630;
+  --text-dim: #43554A;
+  --text-faint: #52665A;
+  --accent: #365B48;
+  --accent-dim: #72917C;
+  --accent-soft: #365B48;
+  --accent-glow: rgba(114, 145, 124, 0.10);
+  --on-accent: #F8F9F5;
+  --term-flag: #8A5A12;
+  --shadow-soft: 0 10px 28px -18px rgba(41, 54, 48, 0.14);
+}
+
+/* ---------- reset ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root[data-scheme="phosphor"]{--bg:#020a04;--bg-alt:#04140a;--surface:#061a0d;--surface-2:#0a2414;--border:#14401f;--border-strong:#1f6b34;--text:#d9ffe2;--text-body:#b9f4c8;--text-dim:#8fe3a6;--text-faint:#8fe3a6;--accent:#33ff77;--accent-dim:#5fd98a;--accent-soft:#5fd98a;--accent-glow:rgba(51,255,119,.12);--on-accent:#02120a;--term-flag:#d8ff6b}
+:root[data-theme="light"][data-scheme="phosphor"]{--bg:#eef7ee;--bg-alt:#dcecdc;--surface:#ffffff;--surface-2:#dcecdc;--border:#7fae8a;--border-strong:#527a5c;--text:#0d2b16;--text-body:#14351e;--text-dim:#2c5236;--text-faint:#2c5236;--accent:#0b6b2f;--accent-dim:#2e7d47;--accent-soft:#0b6b2f;--accent-glow:rgba(11,107,47,.10);--on-accent:#ffffff;--term-flag:#5c6b00}
+:root[data-scheme="amber"]{--bg:#0d0700;--bg-alt:#160d02;--surface:#1c1206;--surface-2:#2a1a08;--border:#4a3010;--border-strong:#7a5218;--text:#ffedc9;--text-body:#ffe0a3;--text-dim:#e8bd72;--text-faint:#e8bd72;--accent:#ffb000;--accent-dim:#e0a53a;--accent-soft:#e0a53a;--accent-glow:rgba(255,176,0,.12);--on-accent:#1a1000;--term-flag:#ffe08a}
+:root[data-theme="light"][data-scheme="amber"]{--bg:#fdf6e9;--bg-alt:#f3e6cb;--surface:#ffffff;--surface-2:#f3e6cb;--border:#c19a4e;--border-strong:#96702e;--text:#38260a;--text-body:#45300e;--text-dim:#6b4d1a;--text-faint:#6b4d1a;--accent:#8a5600;--accent-dim:#a06a12;--accent-soft:#8a5600;--accent-glow:rgba(138,86,0,.10);--on-accent:#ffffff;--term-flag:#7a4d00}
+:root[data-scheme="solarized"]{--bg:#002b36;--bg-alt:#073642;--surface:#073642;--surface-2:#0a4553;--border:#14505f;--border-strong:#1e6a7a;--text:#fdf6e3;--text-body:#eee8d5;--text-dim:#b8c9c4;--text-faint:#b8c9c4;--accent:#2dd4bf;--accent-dim:#7fd8cc;--accent-soft:#7fd8cc;--accent-glow:rgba(42,161,152,.16);--on-accent:#002b36;--term-flag:#e8b86b}
+:root[data-theme="light"][data-scheme="solarized"]{--bg:#fdf6e3;--bg-alt:#eee8d5;--surface:#fffdf4;--surface-2:#eee8d5;--border:#a99a72;--border-strong:#7d7460;--text:#073642;--text-body:#24444d;--text-dim:#43565c;--text-faint:#43565c;--accent:#0b6e63;--accent-dim:#2a7a70;--accent-soft:#0b6e63;--accent-glow:rgba(11,110,99,.10);--on-accent:#ffffff;--term-flag:#8a5a12}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text-body);font-family:var(--font-body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select{font-family:inherit}
+::selection{background:var(--accent);color:var(--on-accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.eyebrow{font-family:var(--font-mono);font-size:13px;letter-spacing:.04em;color:var(--accent);display:inline-flex;align-items:center;gap:8px;margin-bottom:14px}
+.eyebrow__dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

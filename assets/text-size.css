@@ -1,0 +1,40 @@
+/* text-size.css — the A- / 100% / A+ control. lab.css carries
+   --font-scale in every font-size, so this file only has to draw the
+   control itself. The site's copy also re-states home.css; a standalone
+   lab has no home page to re-state. */
+
+:root{--font-scale:1}
+
+/* ---------- the control ----------
+   One segmented terminal control, used twice: inside the hamburger
+   menu (phones and tablets) and in the footer (everyone). It never
+   sits in the header bar itself, where logo + Search + colour circle
+   + theme + hamburger already fill a 320px screen. */
+.text-size{display:inline-flex;align-items:center;gap:10px}
+.text-size__label{
+  font-family:var(--font-mono);font-size:calc(11px * var(--font-scale,1));
+  font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--text-dim);
+}
+.text-size__group{
+  display:inline-flex;border:1px solid var(--border-strong);
+  border-radius:9px;overflow:hidden;background:var(--surface);
+}
+.text-size__group button{
+  min-width:48px;min-height:44px;padding:8px 12px;
+  font-family:var(--font-mono);font-weight:600;color:var(--text);
+  border-right:1px solid var(--border);
+}
+.text-size__group button:last-child{border-right:none}
+/* The button labels deliberately do NOT scale with the page. If A+
+   grew every time it was pressed, the control would move under the
+   visitor's finger, and at 120% it could push the menu wider. The
+   three fixed sizes are the honest preview instead. */
+.text-size__group [data-text-size-step="-1"]{font-size:12px}
+.text-size__group [data-text-size-reset]{font-size:12.5px;color:var(--accent);min-width:62px}
+.text-size__group [data-text-size-step="1"]{font-size:16px}
+.text-size__group button:hover:not(:disabled){background:var(--accent-glow);color:var(--accent)}
+.text-size__group button:disabled{opacity:.35;cursor:default}
+.text-size__group button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+
+
+.text-size[hidden]{display:none}
