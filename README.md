@@ -109,8 +109,6 @@ tests/lab-test.mjs  node tests/lab-test.mjs
 
 ## Licence
 
-I'd recommend MIT for a teaching tool like this — it lets other instructors
-use and adapt it with attribution, which is the point of putting it here.
-There's deliberately no licence file yet, though, because that choice is
-mine to make properly rather than by default. Until one lands, please treat
-the code as all rights reserved and just ask me if you'd like to use it.
+MIT — see [LICENSE](LICENSE). Use it in your own classroom, adapt it, fork
+it and put your name on your version; just keep the copyright notice in the
+code. That's the point of putting a teaching tool here.
